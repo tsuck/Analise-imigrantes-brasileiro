@@ -4,7 +4,7 @@ Este projeto tem como objetivo analisar o perfil e a evolução dos imigrantes b
 
 ## Análise Realizada
 
-A análise foi conduzida no Jupyter Notebook [`analise_de_imigrantes_brasileiros.ipynb`](analise_de_imigrantes_brasileiros.ipynb). Foram exploradas tendências de imigração ao longo dos anos, distribuição por países da América do Sul, além de visualizações para identificar padrões relevantes sobre a imigração brasileira.
+A análise foi conduzida no Jupyter Notebook [`meu_notebook.ipynb`](meu_notebook.ipynb). Foram exploradas tendências de imigração ao longo dos anos, distribuição por países da América do Sul, além de visualizações para identificar padrões relevantes sobre a imigração brasileira.
 
 ## Base de Dados
 

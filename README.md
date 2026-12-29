@@ -23,3 +23,4 @@ As principais bibliotecas utilizadas, listadas em [`requirements.txt`](requireme
 ## Visualização
 
 ![Imigração na América do Sul](imagens/imigracao_america_sul.png)
+![Imigração na América do Sul](imagens/imigracao_america_sul2.png)

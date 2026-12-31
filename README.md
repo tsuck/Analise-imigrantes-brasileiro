@@ -24,3 +24,16 @@ As principais bibliotecas utilizadas, listadas em [`requirements.txt`](requireme
 
 ![Imigração na América do Sul](imagens/imigracao_america_sul.png)
 ![Imigração na América do Sul](imagens/imigracao_america_sul2.png)
+
+## Como Executar
+
+Instale as dependências e abra o notebook:
+
+```bash
+pip install -r requirements.txt
+jupyter notebook meu_notebook.ipynb
+```
+
+## Contexto
+
+Projeto desenvolvido durante o curso **GitHub: como publicar projetos em dados**, da Alura, concluído em dezembro de 2026.
